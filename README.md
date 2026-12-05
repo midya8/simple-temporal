@@ -41,7 +41,7 @@ edge deletion, and a minimal repair need not have minimum cardinality.
 
 ## Bounds and witnesses
 
-- All ordered time differences: exact finite bound, original-index path and complete attaining schedule; or an anchored ray proving unboundedness.
+- All ordered time differences: a finite bound that is exact, the original-index path and a complete attaining schedule; or an anchored ray proving unboundedness.
 - Full directed bound matrix and complete base schedule. Times can be negative; `t0=0` removes only a common translation.
 - Each original edge removed separately: an alternate implication path, or a schedule satisfying every other edge and violating the removed one.
 - Negative-cycle inconsistency witness with every original inequality and the impossible summed inequality.
